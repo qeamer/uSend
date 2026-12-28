@@ -1,0 +1,18 @@
+# Changelog
+
+## 1.1.0 – not released yet
+- Windows and Linux update themselves at startup, shown by a red line
+- Larger window with the full IP address and a short hint
+- Android app prepared for Google Play
+
+## 1.0.2 – 2026-12-28
+- Finer brushed-steel finish on logo, icons and buttons
+- The Android APK was later removed; the app is coming to Google Play
+
+## 1.0.1 – 2026-12-28
+- Brushed-steel finish on everything red
+- Sharper system font
+
+## 1.0.0 – 2026-12-28
+- First release: files between phone and PC over Wi-Fi, encrypted, no account
+- Windows, Linux and Android, English and Norwegian
