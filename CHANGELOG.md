@@ -2,7 +2,7 @@
 
 ## 1.1.0 – not released yet
 - Windows and Linux update themselves at startup, shown by a red line
-- Seven languages: English, Norwegian, Swedish, Danish, German, Spanish and French.
+- Five languages: English, Norwegian, German, Spanish and French.
 - Larger window with the full IP address and a short hint
 - Android app prepared for Google Play
 

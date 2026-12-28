@@ -1,17 +1,14 @@
 <p align="center">
-  <a href="README.md"><img src="bilder/en.svg" width="80" alt="English"></a>
-  <a href="README.no.md"><img src="bilder/no-valgt.svg" width="80" alt="Norsk"></a>
-  <a href="README.sv.md"><img src="bilder/sv.svg" width="80" alt="Svenska"></a>
-  <a href="README.da.md"><img src="bilder/da.svg" width="80" alt="Dansk"></a>
-  <br>
-  <a href="README.de.md"><img src="bilder/de.svg" width="80" alt="Deutsch"></a>
-  <a href="README.es.md"><img src="bilder/es.svg" width="80" alt="Español"></a>
-  <a href="README.fr.md"><img src="bilder/fr.svg" width="80" alt="Français"></a>
+  <a href="README.md"><img src="bilder/en.svg" width="56" alt="English"></a>
+  <a href="README.no.md"><img src="bilder/no-valgt.svg" width="56" alt="Norsk"></a>
+  <a href="README.de.md"><img src="bilder/de.svg" width="56" alt="Deutsch"></a>
+  <a href="README.es.md"><img src="bilder/es.svg" width="56" alt="Español"></a>
+  <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
 <p align="center"><img src="bilder/topp-no.svg" alt="uSend – enkel fildeling fra mobil til PC"></p>
 
-<p align="center"><img src="bilder/tall-no.svg" alt="Omtrent 30 ms oppstart, PC-program 1,4 MB, Android-app 29 kB, kryptert med TLS"></p>
+<p align="center"><img src="bilder/tall-no.svg" alt="Omtrent 0,1 s oppstart, PC-program 1,4 MB, Android-app 33 kB, kryptert med TLS"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="42%" alt="Windows: uSend-Setup.exe"></a>
