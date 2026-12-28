@@ -1,0 +1,11 @@
+uSend envoie des fichiers entre le mobile et le PC sur votre propre réseau local, de façon chiffrée. Ni compte, ni service cloud, ni publicité, ni pistage. uSend ne se connecte pas à internet et le développeur ne reçoit aucune donnée.
+
+Le PC conserve : les fichiers reçus, le dossier et la langue choisis, le code du lien, le certificat et la clé privée. L’installation crée des raccourcis et, sous Windows, une entrée dans Applications installées. Un fichier temporaire existe pendant un transfert.
+
+Le mobile conserve : l’appli Android garde le lien vers votre PC, les fichiers téléchargés (dans Téléchargements) et les données habituelles de la vue web. Une copie temporaire est supprimée après l’envoi, mais peut rester si l’appli est interrompue. Un navigateur peut garder le lien dans l’historique, l’exception de certificat, le réglage d’envoi direct et les noms de dossiers saisis.
+
+Qui a accès : toute personne sur le même réseau disposant du code QR ou du lien peut envoyer des fichiers au PC, voir les noms des sous-dossiers du dossier de réception, et voir, télécharger ou retirer les fichiers que vous avez déposés. Ne partagez pas le code.
+
+Les fichiers sont envoyés tels quels : les photos peuvent contenir le lieu et l’heure. La désinstallation supprime les réglages d’uSend, pas les fichiers reçus.
+
+© 2026 Kent Nygjerdet

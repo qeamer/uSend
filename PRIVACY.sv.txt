@@ -1,0 +1,11 @@
+uSend skickar filer mellan mobilen och datorn över ditt eget lokala nätverk, krypterat. Inget konto, ingen molntjänst, reklam eller spårning. uSend ansluter inte till internet, och utvecklaren får inga data.
+
+Datorn sparar: filerna du tar emot, valt mapp- och språkval, koden i länken, certifikatet och den privata nyckeln. Installationen skapar genvägar, och i Windows en post under Installerade appar. En tillfällig fil finns medan en överföring pågår.
+
+Mobilen sparar: Android-appen sparar länken till datorn, filerna du hämtar (i Nedladdningar) och vanliga webbvisningsdata. En tillfällig kopia tas bort efter att den skickats, men kan bli kvar om appen avbryts. En webbläsare kan spara länken i historiken, certifikatundantaget, valet för direktöverföring och mappnamn du har skrivit.
+
+Vem får åtkomst: alla på samma nätverk som har QR-koden eller länken kan skicka filer till datorn, se namnen på undermapparna i mottagningsmappen och se, hämta eller ta bort filerna du har dragit in. Dela inte koden.
+
+Filerna skickas oförändrade, så bilder kan innehålla plats och tidpunkt. Avinstallation tar bort uSends inställningar, inte filerna du har tagit emot.
+
+© 2026 Kent Nygjerdet

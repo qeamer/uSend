@@ -1,6 +1,12 @@
 <p align="center">
-  <a href="README.md"><img src="bilder/en.svg" width="124" alt="English"></a>
-  <a href="README.no.md"><img src="bilder/no-valgt.svg" width="124" alt="Norsk"></a>
+  <a href="README.md"><img src="bilder/en.svg" width="80" alt="English"></a>
+  <a href="README.no.md"><img src="bilder/no-valgt.svg" width="80" alt="Norsk"></a>
+  <a href="README.sv.md"><img src="bilder/sv.svg" width="80" alt="Svenska"></a>
+  <a href="README.da.md"><img src="bilder/da.svg" width="80" alt="Dansk"></a>
+  <br>
+  <a href="README.de.md"><img src="bilder/de.svg" width="80" alt="Deutsch"></a>
+  <a href="README.es.md"><img src="bilder/es.svg" width="80" alt="Español"></a>
+  <a href="README.fr.md"><img src="bilder/fr.svg" width="80" alt="Français"></a>
 </p>
 
 <p align="center"><img src="bilder/topp-no.svg" alt="uSend – enkel fildeling fra mobil til PC"></p>
