@@ -3,7 +3,7 @@
   <a href="README.no.md"><img src="bilder/no-valgt.svg" width="124" alt="Norsk"></a>
 </p>
 
-<p align="center"><img src="bilder/topp-no.svg" alt="uSend – filer mellom mobil og PC over Wi-Fi"></p>
+<p align="center"><img src="bilder/topp-no.svg" alt="uSend – enkel fildeling fra mobil til PC"></p>
 
 <p align="center"><img src="bilder/tall-no.svg" alt="Omtrent 30 ms oppstart, PC-program 1,4 MB, Android-app 29 kB, kryptert med TLS"></p>
 

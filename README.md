@@ -3,7 +3,7 @@
   <a href="README.no.md"><img src="bilder/no.svg" width="124" alt="Norsk"></a>
 </p>
 
-<p align="center"><img src="bilder/topp.svg" alt="uSend – files between phone and PC over Wi-Fi"></p>
+<p align="center"><img src="bilder/topp.svg" alt="uSend – simple filesharing from phone to PC"></p>
 
 <p align="center"><img src="bilder/tall.svg" alt="About 30 ms startup, PC program 1.4 MB, Android app 29 kB, encrypted with TLS"></p>
 
