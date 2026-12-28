@@ -10,7 +10,7 @@ Click a tile to download from the [latest release](https://github.com/qeamer/uSe
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="240" alt="Windows: uSend-Setup.exe"></a>
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend.apk"><img src="bilder/last-android.svg" width="240" alt="Android: uSend.apk"></a>
+  <img src="bilder/last-android.svg" width="240" alt="Android: coming soon on Google Play">
   <br>
   <a href="#how-it-works"><img src="bilder/last-ios.svg" width="240" alt="iPhone: Add to Home Screen"></a>
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="240" alt="Linux: Ubuntu and Arch"></a>
@@ -19,7 +19,7 @@ Click a tile to download from the [latest release](https://github.com/qeamer/uSe
 <img align="right" src="bilder/installer.png" width="216" alt="Install screen with language, folder choice and an Install button">
 
 - **Windows:** run `uSend-Setup.exe`, pick English or Norwegian and a folder, then click *Install*. You get shortcuts on the desktop and in the Start menu. Remove it under *Installed apps*.
-- **Android:** open `uSend.apk` on the phone and allow the installation. The app follows the phone's language.
+- **Android:** the app is coming soon on Google Play. Until then, scan the QR code and use uSend in the browser.
 - **iPhone:** scan the QR code, open the page in Safari and choose *Share → Add to Home Screen*. Not tested yet.
 - **Linux (x86_64):** unpack `uSend-linux-x86_64.tar.gz` and run `sh uSend/install.sh`. No `sudo`. Remove with `--remove`. Needs glibc 2.39 or newer (Ubuntu 24.04+, Arch). Uses port 8443. Tested on Ubuntu 26.04 in WSL, not on Arch.
 
@@ -43,7 +43,7 @@ The program is not signed, so Windows may warn about an unknown publisher.
 
 The browser warns about an unknown certificate the first time. It is your own PC's certificate.
 
-**Android app (optional):** install `uSend.apk`, open the link from the QR code, tap *Share → uSend → Connect*. After that you can share straight from the gallery, without warnings.
+**Android app (optional, coming soon on Google Play):** install it, open the link from the QR code, tap *Share → uSend → Connect*. After that you can share straight from the gallery, without warnings.
 
 - **Direct transfer** on: files go straight to `Documents\uSend Files`.
 - **Direct transfer** off: pick or type a subfolder first.
@@ -99,7 +99,7 @@ Run on the same machine as the server, on Windows and on Ubuntu in WSL: 500 file
 | Android app | Android 8 or newer. *Get* in the app needs Android 10. |
 | iPhone | Through the browser (not tested yet) |
 | Languages | English and Norwegian |
-| Sizes | `uSend.exe` 1.4 MB · `uSend.apk` 29 kB · Linux package 1 MB |
+| Sizes | `uSend.exe` 1.4 MB · Linux package 1 MB |
 | File types | All. Windows shortcuts such as `.lnk` get `_` after the name. |
 | Limits | 50 GB per file to the PC. 5 GB of disk is always kept free. |
 | Port | 443, otherwise 8443–8462 |
