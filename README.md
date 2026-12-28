@@ -6,22 +6,20 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp.svg" alt="uSend – simple filesharing from phone to PC"></p>
+<p align="center"><img src="bilder/topp.svg" width="360" alt="uSend – simple filesharing from phone to PC"></p>
 
-<p align="center"><img src="bilder/tall.svg" alt="Starts in about 0.1 s, PC program 1.4 MB, Android app 33 kB, encrypted with TLS"></p>
+<p align="center"><img src="bilder/tall.svg" width="360" alt="Starts in about 0.1 s, PC program 1.4 MB, Android app 33 kB, encrypted with TLS"></p>
 
 <p align="center">
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="42%" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android.svg" width="42%" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="160" alt="Windows: uSend-Setup.exe"></a>
+  <img src="bilder/last-android.svg" width="160" alt="Android: coming soon on Google Play">
   <br>
-  <a href="#how-it-works"><img src="bilder/last-ios.svg" width="42%" alt="iPhone: Add to Home Screen"></a>
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="42%" alt="Linux: Ubuntu and Arch"></a>
+  <a href="#how-it-works"><img src="bilder/last-ios.svg" width="160" alt="iPhone: Add to Home Screen"></a>
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="160" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
 <p align="center">
-  <img src="bilder/pc.png" width="31%" alt="uSend on the PC with a QR code (example)">
-  <img src="bilder/mobil-hent.png" width="31%" alt="Files ready to download on the phone">
-  <img src="bilder/mobil-mappe.png" width="31%" alt="Folder choice and the send button on the phone">
+  <img src="bilder/skjerm-en.png" width="720" alt="uSend on the PC with a QR code (example). Files ready to download on the phone. Folder choice and the send button on the phone">
 </p>
 
 ## How it works

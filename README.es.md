@@ -6,22 +6,20 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp-es.svg" alt="uSend – archivos del móvil al PC"></p>
+<p align="center"><img src="bilder/topp-es.svg" width="360" alt="uSend – archivos del móvil al PC"></p>
 
-<p align="center"><img src="bilder/tall-es.svg" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
+<p align="center"><img src="bilder/tall-es.svg" width="360" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
 
 <p align="center">
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="42%" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android-es.svg" width="42%" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="160" alt="Windows: uSend-Setup.exe"></a>
+  <img src="bilder/last-android-es.svg" width="160" alt="Android: coming soon on Google Play">
   <br>
-  <a href="#cómo-funciona"><img src="bilder/last-ios-es.svg" width="42%" alt="iPhone: Add to Home Screen"></a>
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="42%" alt="Linux: Ubuntu and Arch"></a>
+  <a href="#cómo-funciona"><img src="bilder/last-ios-es.svg" width="160" alt="iPhone: Add to Home Screen"></a>
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="160" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
 <p align="center">
-  <img src="bilder/pc.png" width="31%" alt="uSend on the PC with a QR code (example)">
-  <img src="bilder/mobil-hent.png" width="31%" alt="Files ready to download on the phone">
-  <img src="bilder/mobil-mappe.png" width="31%" alt="Folder choice and the send button on the phone">
+  <img src="bilder/skjerm-es.png" width="720" alt="uSend on the PC with a QR code (example). Files ready to download on the phone. Folder choice and the send button on the phone">
 </p>
 
 ## Cómo funciona
