@@ -6,16 +6,16 @@
   <a href="README.fr.md"><img src="bilder/fr-valgt.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp-fr.svg" width="360" alt="uSend – vos fichiers du mobile au PC"></p>
+<p align="center"><img src="bilder/topp-fr.svg" width="420" alt="uSend – vos fichiers du mobile au PC"></p>
 
-<p align="center"><img src="bilder/tall-fr.svg" width="360" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
+<p align="center"><img src="bilder/tall-fr.svg" width="420" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
 
 <p align="center">
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="160" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android-fr.svg" width="160" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
+  <img src="bilder/last-android-fr.svg" width="170" alt="Android: coming soon on Google Play">
   <br>
-  <a href="#comment-ça-marche"><img src="bilder/last-ios-fr.svg" width="160" alt="iPhone: Add to Home Screen"></a>
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="160" alt="Linux: Ubuntu and Arch"></a>
+  <a href="#comment-ça-marche"><img src="bilder/last-ios-fr.svg" width="170" alt="iPhone: Add to Home Screen"></a>
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 1. Lancez **uSend** sur le PC.
 2. Scannez le code QR avec le mobile, sur le même Wi-Fi.
-3. Touchez *Envoyer photos et fichiers*, ou glissez des fichiers dans la fenêtre pour les récupérer sur le mobile.
+3. Touchez *Envoyer*, ou glissez des fichiers dans la fenêtre pour les récupérer sur le mobile.
 
 Le navigateur signale le certificat la première fois. C’est celui de votre PC.
 

@@ -3,6 +3,8 @@
 ## 1.1.0 – not released yet
 - Windows and Linux update themselves at startup, shown by a red line
 - Five languages: English, Norwegian, German, Spanish and French.
+- Phone: a button for the main folder when choosing where to send
+- PC: clearer text about dropping files for your phone
 - Larger window with the full IP address and a short hint
 - Android app prepared for Google Play
 

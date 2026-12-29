@@ -6,16 +6,16 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp-de.svg" width="360" alt="uSend – einfach Dateien vom Handy zum PC"></p>
+<p align="center"><img src="bilder/topp-de.svg" width="420" alt="uSend – einfach Dateien vom Handy zum PC"></p>
 
-<p align="center"><img src="bilder/tall-de.svg" width="360" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
+<p align="center"><img src="bilder/tall-de.svg" width="420" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
 
 <p align="center">
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="160" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android-de.svg" width="160" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
+  <img src="bilder/last-android-de.svg" width="170" alt="Android: coming soon on Google Play">
   <br>
-  <a href="#so-funktioniert-es"><img src="bilder/last-ios-de.svg" width="160" alt="iPhone: Add to Home Screen"></a>
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="160" alt="Linux: Ubuntu and Arch"></a>
+  <a href="#so-funktioniert-es"><img src="bilder/last-ios-de.svg" width="170" alt="iPhone: Add to Home Screen"></a>
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 1. Starte **uSend** auf dem PC.
 2. Scanne den QR-Code mit dem Handy, im selben WLAN.
-3. Tippe auf *Fotos und Dateien senden*, oder zieh Dateien ins Fenster, um sie aufs Handy zu holen.
+3. Tippe auf *Dateien senden*, oder zieh Dateien ins Fenster, um sie aufs Handy zu holen.
 
 Der Browser warnt beim ersten Mal vor dem Zertifikat. Es ist das deines eigenen PCs.
 

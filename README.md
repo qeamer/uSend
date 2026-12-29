@@ -6,16 +6,16 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp.svg" width="360" alt="uSend – simple filesharing from phone to PC"></p>
+<p align="center"><img src="bilder/topp.svg" width="420" alt="uSend – simple filesharing from phone to PC"></p>
 
-<p align="center"><img src="bilder/tall.svg" width="360" alt="Starts in about 0.1 s, PC program 1.4 MB, Android app 33 kB, encrypted with TLS"></p>
+<p align="center"><img src="bilder/tall.svg" width="420" alt="Starts in about 0.1 s, PC program 1.4 MB, Android app 33 kB, encrypted with TLS"></p>
 
 <p align="center">
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="160" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android.svg" width="160" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
+  <img src="bilder/last-android.svg" width="170" alt="Android: coming soon on Google Play">
   <br>
-  <a href="#how-it-works"><img src="bilder/last-ios.svg" width="160" alt="iPhone: Add to Home Screen"></a>
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="160" alt="Linux: Ubuntu and Arch"></a>
+  <a href="#how-it-works"><img src="bilder/last-ios.svg" width="170" alt="iPhone: Add to Home Screen"></a>
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
 <p align="center">

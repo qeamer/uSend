@@ -6,16 +6,16 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp-es.svg" width="360" alt="uSend – archivos del móvil al PC"></p>
+<p align="center"><img src="bilder/topp-es.svg" width="420" alt="uSend – archivos del móvil al PC"></p>
 
-<p align="center"><img src="bilder/tall-es.svg" width="360" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
+<p align="center"><img src="bilder/tall-es.svg" width="420" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
 
 <p align="center">
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="160" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android-es.svg" width="160" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
+  <img src="bilder/last-android-es.svg" width="170" alt="Android: coming soon on Google Play">
   <br>
-  <a href="#cómo-funciona"><img src="bilder/last-ios-es.svg" width="160" alt="iPhone: Add to Home Screen"></a>
-  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="160" alt="Linux: Ubuntu and Arch"></a>
+  <a href="#cómo-funciona"><img src="bilder/last-ios-es.svg" width="170" alt="iPhone: Add to Home Screen"></a>
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 1. Abre **uSend** en el PC.
 2. Escanea el código QR con el móvil, en la misma Wi-Fi.
-3. Toca *Enviar fotos y archivos*, o arrastra archivos a la ventana para descargarlos en el móvil.
+3. Toca *Enviar archivos*, o arrastra archivos a la ventana para descargarlos en el móvil.
 
 El navegador avisa del certificado la primera vez. Es el de tu propio PC.
 
