@@ -6,9 +6,7 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp.svg" width="420" alt="uSend – simple filesharing from phone to PC"></p>
-
-<p align="center"><img src="bilder/tall.svg" width="420" alt="Starts in about 0.1 s, PC program 1.5 MB, Android app 33 kB, encrypted with TLS"></p>
+<p align="center"><img src="bilder/guide-en.webp" width="820" alt="uSend – simple filesharing from phone to PC"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
@@ -18,9 +16,7 @@
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
-<p align="center">
-  <img src="bilder/skjerm-en.png" width="720" alt="uSend on the PC with a QR code (example). Files ready to download on the phone. Folder choice and the send button on the phone">
-</p>
+<p align="center"><sub>Starts in about 0.1 s · PC program 1.5 MB · Android app 33 kB · Encrypted with TLS</sub></p>
 
 ## How it works
 
@@ -44,3 +40,11 @@ Encrypted on your own network. No account, cloud, ads or tracking. Anyone with t
 [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.txt) · [Personvern](PERSONVERN.txt) · [Font licence](FONT-LICENSE.txt) (the logo is based on Lora)
 
 © 2026 Kent Nygjerdet
+
+## Build it yourself
+
+```powershell
+cd rust; cargo build --release
+```
+
+`sh android/bygg.sh` builds the APK, `sh linux/bygg.sh` the Linux package. `sh tools/release.sh` publishes a release.

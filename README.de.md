@@ -6,9 +6,7 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/topp-de.svg" width="420" alt="uSend – einfach Dateien vom Handy zum PC"></p>
-
-<p align="center"><img src="bilder/tall-de.svg" width="420" alt="≈ 0,1 s · 1,5 MB · 33 kB · TLS"></p>
+<p align="center"><img src="bilder/guide-de.webp" width="820" alt="uSend – einfach Dateien vom Handy zum PC"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
@@ -18,9 +16,7 @@
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
-<p align="center">
-  <img src="bilder/skjerm-de.png" width="720" alt="uSend on the PC with a QR code (example). Files ready to download on the phone. Folder choice and the send button on the phone">
-</p>
+<p align="center"><sub>≈ 0,1 s · 1,5 MB · 33 kB · TLS</sub></p>
 
 ## So funktioniert es
 
