@@ -8,7 +8,7 @@
 
 <p align="center"><img src="bilder/topp-no.svg" width="420" alt="uSend – enkel fildeling fra mobil til PC"></p>
 
-<p align="center"><img src="bilder/tall-no.svg" width="420" alt="Omtrent 0,1 s oppstart, PC-program 1,4 MB, Android-app 33 kB, kryptert med TLS"></p>
+<p align="center"><img src="bilder/tall-no.svg" width="420" alt="Omtrent 0,1 s oppstart, PC-program 1,5 MB, Android-app 33 kB, kryptert med TLS"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>

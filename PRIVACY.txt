@@ -1,10 +1,10 @@
-uSend sends files between your phone and PC over your own local network, encrypted. No account, cloud service, ads or tracking. uSend does not connect to the internet, and the developer receives no data.
+uSend sends files between your phone and PC over your own local network, encrypted. No account, cloud service, ads or tracking. Files go only over your local network. The one exception is the update check: installed copies from GitHub ask GitHub for a newer version when they start and once a day, and install it themselves; the Android app only tells you about it. GitHub then sees your IP address, as with any download. No files or personal data are sent, and the developer receives no data. Updating can be turned off on the install screen ("Never ask" in the Android app). The Microsoft Store and Snap versions are updated by the store.
 
 The PC stores: the files you receive, the chosen folder and language, the code in the link, the certificate and the private key. Installing creates shortcuts, and on Windows an entry under Installed apps. A temporary file exists while a transfer is running.
 
 The phone stores: the Android app keeps the link to your PC, the files you download (in Downloads) and ordinary web view data. A temporary copy is deleted after sending, but may remain if the app is interrupted. A browser may keep the link in its history, the certificate exception, your direct transfer setting and folder names you have typed.
 
-Who has access: anyone on the same network who has the QR code or link can send files to the PC, see the names of the subfolders in the receive folder, and see, download or remove the files you have dragged in. Do not share the code.
+Who has access: anyone on the same network who has the QR code or link can send files to the PC (to the receive folder, Pictures or Videos), see the names of the subfolders in the receive folder, and see, download or remove the files you have dragged in. Do not share the code.
 
 Files are sent unchanged, so photos may contain location and time. Uninstalling removes uSend's settings, not the files you have received.
 

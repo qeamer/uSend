@@ -8,7 +8,7 @@
 
 <p align="center"><img src="bilder/topp.svg" width="420" alt="uSend – simple filesharing from phone to PC"></p>
 
-<p align="center"><img src="bilder/tall.svg" width="420" alt="Starts in about 0.1 s, PC program 1.4 MB, Android app 33 kB, encrypted with TLS"></p>
+<p align="center"><img src="bilder/tall.svg" width="420" alt="Starts in about 0.1 s, PC program 1.5 MB, Android app 33 kB, encrypted with TLS"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>

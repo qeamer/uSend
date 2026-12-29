@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 – not released yet
+## 1.1.0 – 2026-12-29
 - Windows and Linux update themselves at startup, shown by a red line
 - Five languages: English, Norwegian, German, Spanish and French.
 - Phone: a button for the main folder when choosing where to send
@@ -8,7 +8,7 @@
 - PC: shows which folder the files land in
 - Phone: send straight to the Pictures or Videos folder on the PC
 - PC: larger logo, smaller address
-- Larger window with the full IP address and a short hint
+- Larger window with a short hint, and a roomier install screen
 - Android app prepared for Google Play
 
 ## 1.0.2 – 2026-12-28

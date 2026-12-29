@@ -1,10 +1,10 @@
-uSend envía archivos entre el móvil y el PC por tu propia red local, cifrados. Sin cuenta, servicio en la nube, publicidad ni rastreo. uSend no se conecta a internet y el desarrollador no recibe datos.
+uSend envía archivos entre el móvil y el PC por tu propia red local, cifrados. Sin cuenta, servicio en la nube, publicidad ni rastreo. Los archivos solo pasan por tu red local. La única excepción es la comprobación de actualizaciones: las versiones instaladas desde GitHub preguntan a GitHub por una versión nueva al arrancar y una vez al día, y la instalan solas; la app de Android solo avisa. GitHub ve entonces tu dirección IP, como en cualquier descarga. No se envían archivos ni datos personales, y el desarrollador no recibe datos. La actualización se puede desactivar en la pantalla de instalación («No preguntar» en la app de Android). Las versiones de Microsoft Store y Snap las actualiza la tienda.
 
 El PC guarda: los archivos que recibes, la carpeta y el idioma elegidos, el código del enlace, el certificado y la clave privada. La instalación crea accesos directos y, en Windows, una entrada en Aplicaciones instaladas. Hay un archivo temporal mientras dura una transferencia.
 
 El móvil guarda: la app de Android guarda el enlace a tu PC, los archivos que descargas (en Descargas) y datos normales de la vista web. Una copia temporal se borra tras el envío, pero puede quedar si la app se interrumpe. Un navegador puede guardar el enlace en el historial, la excepción del certificado, el ajuste de envío directo y los nombres de carpeta que hayas escrito.
 
-Quién tiene acceso: cualquiera en la misma red con el código QR o el enlace puede enviar archivos al PC, ver los nombres de las subcarpetas de la carpeta de recepción y ver, descargar o quitar los archivos que hayas arrastrado. No compartas el código.
+Quién tiene acceso: cualquiera en la misma red con el código QR o el enlace puede enviar archivos al PC (a la carpeta de recepción, Imágenes o Vídeos), ver los nombres de las subcarpetas de la carpeta de recepción y ver, descargar o quitar los archivos que hayas arrastrado. No compartas el código.
 
 Los archivos se envían sin cambios, así que las fotos pueden contener la ubicación y la hora. Al desinstalar se borran los ajustes de uSend, no los archivos recibidos.
 

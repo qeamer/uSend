@@ -8,7 +8,7 @@
 
 <p align="center"><img src="bilder/topp-de.svg" width="420" alt="uSend – einfach Dateien vom Handy zum PC"></p>
 
-<p align="center"><img src="bilder/tall-de.svg" width="420" alt="≈ 0,1 s · 1,4 MB · 33 kB · TLS"></p>
+<p align="center"><img src="bilder/tall-de.svg" width="420" alt="≈ 0,1 s · 1,5 MB · 33 kB · TLS"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
