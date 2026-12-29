@@ -6,6 +6,8 @@
 - Phone: a button for the main folder when choosing where to send
 - PC: clearer text about dropping files for your phone
 - PC: shows which folder the files land in
+- Phone: send straight to the Pictures or Videos folder on the PC
+- PC: larger logo, smaller address
 - Larger window with the full IP address and a short hint
 - Android app prepared for Google Play
 
