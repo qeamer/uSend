@@ -5,6 +5,7 @@
 - Five languages: English, Norwegian, German, Spanish and French.
 - Phone: a button for the main folder when choosing where to send
 - PC: clearer text about dropping files for your phone
+- PC: shows which folder the files land in
 - Larger window with the full IP address and a short hint
 - Android app prepared for Google Play
 
