@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android-no.svg" width="170" alt="Android: kommer på Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend.apk"><img src="bilder/last-android-no.svg" width="170" alt="Android: uSend.apk"></a>
   <br>
   <a href="#slik-virker-det"><img src="bilder/last-ios-no.svg" width="170" alt="iPhone: legg til på Hjem-skjerm"></a>
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
@@ -31,7 +31,7 @@ Nettleseren varsler om sertifikatet første gang. Det er din egen PC sitt.
 - **Windows 10/11:** kjør `uSend-Setup.exe`. Den er ikke signert, så Windows kan advare.
 - **Linux x86_64** (glibc 2.39+): pakk ut, og kjør `sh uSend/install.sh`.
 - **iPhone:** åpne siden i Safari, *Del → Legg til på Hjem-skjerm*. Ikke testet ennå.
-- **Android:** bruk nettleseren til appen ligger på Google Play.
+- **Android:** last ned `uSend.apk` på mobilen og tillat installasjonen. Ikke på Google Play ennå.
 
 ## Trygt
 

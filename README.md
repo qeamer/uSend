@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android.svg" width="170" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend.apk"><img src="bilder/last-android.svg" width="170" alt="Android: uSend.apk"></a>
   <br>
   <a href="#how-it-works"><img src="bilder/last-ios.svg" width="170" alt="iPhone: Add to Home Screen"></a>
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
@@ -31,7 +31,7 @@ The browser warns about the certificate the first time. It is your own PC's.
 - **Windows 10/11:** run `uSend-Setup.exe`. It is not signed, so Windows may warn.
 - **Linux x86_64** (glibc 2.39+): unpack, then `sh uSend/install.sh`.
 - **iPhone:** open the page in Safari, *Share → Add to Home Screen*. Not tested yet.
-- **Android:** use the browser until the app is on Google Play.
+- **Android:** download `uSend.apk` on the phone and allow the install. Not on Google Play yet.
 
 ## Safe
 

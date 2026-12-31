@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
-  <img src="bilder/last-android-es.svg" width="170" alt="Android: coming soon on Google Play">
+  <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend.apk"><img src="bilder/last-android-es.svg" width="170" alt="Android: uSend.apk"></a>
   <br>
   <a href="#cómo-funciona"><img src="bilder/last-ios-es.svg" width="170" alt="iPhone: Add to Home Screen"></a>
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
@@ -31,7 +31,7 @@ El navegador avisa del certificado la primera vez. Es el de tu propio PC.
 - **Windows 10/11:** ejecuta `uSend-Setup.exe`. No está firmado, así que Windows puede avisar.
 - **Linux x86_64** (glibc 2.39+): descomprime y ejecuta `sh uSend/install.sh`.
 - **iPhone:** abre la página en Safari, *Compartir → Añadir a pantalla de inicio*. Aún sin probar.
-- **Android:** usa el navegador hasta que la app esté en Google Play.
+- **Android:** descarga `uSend.apk` en el móvil y permite la instalación. Aún no está en Google Play.
 
 ## Seguro
 
