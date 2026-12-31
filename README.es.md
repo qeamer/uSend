@@ -31,12 +31,12 @@ El navegador avisa del certificado la primera vez. Es el de tu propio PC.
 - **Windows 10/11:** ejecuta `uSend-Setup.exe`. No está firmado, así que Windows puede avisar.
 - **Linux x86_64** (glibc 2.39+): descomprime y ejecuta `sh uSend/install.sh`.
 - **iPhone:** abre la página en Safari, *Compartir → Añadir a pantalla de inicio*. Aún sin probar.
-- **Android:** descarga `uSend.apk` en el móvil y permite la instalación. Aún no está en Google Play.
+- **Android:** descarga `uSend.apk` en el móvil y permite la instalación. Aún no está en Google Play. Ábrela y toca *Escanear código QR*.
 
 ## Seguro
 
 Cifrado en tu propia red. Sin cuenta, nube, anuncios ni rastreo. Quien tenga el código QR puede enviar archivos a tu PC, así que no lo compartas.
 
-[Cambios](CHANGELOG.md) · [Privacidad](PRIVACY.es.txt) · [Licencia de fuente](FONT-LICENSE.txt) (el logo se basa en Lora)
+[Cambios](CHANGELOG.md) · [Privacidad](PRIVACY.es.txt) · [Licencia de fuente](FONT-LICENSE.txt) · [ZXing](ZXING-LICENSE.txt) (el logo se basa en Lora)
 
 © 2026 Kent Nygjerdet

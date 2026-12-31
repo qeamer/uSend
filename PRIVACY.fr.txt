@@ -2,7 +2,7 @@ uSend envoie des fichiers entre le mobile et le PC sur votre propre réseau loca
 
 Le PC conserve : les fichiers reçus, le dossier et la langue choisis, le code du lien, le certificat et la clé privée. L’installation crée des raccourcis et, sous Windows, une entrée dans Applications installées. Un fichier temporaire existe pendant un transfert.
 
-Le mobile conserve : l’appli Android garde le lien vers votre PC, les fichiers téléchargés (dans Téléchargements) et les données habituelles de la vue web. Une copie temporaire est supprimée après l’envoi, mais peut rester si l’appli est interrompue. Un navigateur peut garder le lien dans l’historique, l’exception de certificat, le réglage d’envoi direct et les noms de dossiers saisis.
+Le mobile conserve : l’appli Android garde le lien vers votre PC, les fichiers téléchargés (dans Téléchargements) et les données habituelles de la vue web. Une copie temporaire est supprimée après l’envoi, mais peut rester si l’appli est interrompue. Un navigateur peut garder le lien dans l’historique, l’exception de certificat, le réglage d’envoi direct et les noms de dossiers saisis. L’appli Android n’utilise l’appareil photo que pour lire le code QR ; aucune image n’est conservée ni envoyée.
 
 Qui a accès : toute personne sur le même réseau disposant du code QR ou du lien peut envoyer des fichiers au PC (dans le dossier de réception, Images ou Vidéos), voir les noms des sous-dossiers du dossier de réception, et voir, télécharger ou retirer les fichiers que vous avez déposés. Ne partagez pas le code.
 

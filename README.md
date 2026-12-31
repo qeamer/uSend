@@ -31,13 +31,13 @@ The browser warns about the certificate the first time. It is your own PC's.
 - **Windows 10/11:** run `uSend-Setup.exe`. It is not signed, so Windows may warn.
 - **Linux x86_64** (glibc 2.39+): unpack, then `sh uSend/install.sh`.
 - **iPhone:** open the page in Safari, *Share → Add to Home Screen*. Not tested yet.
-- **Android:** download `uSend.apk` on the phone and allow the install. Not on Google Play yet.
+- **Android:** download `uSend.apk` on the phone and allow the install. Not on Google Play yet. Open it and tap *Scan QR code*.
 
 ## Safe
 
 Encrypted on your own network. No account, cloud, ads or tracking. Anyone with the QR code can send files to your PC, so do not share it.
 
-[Changelog](CHANGELOG.md) · [Privacy](PRIVACY.txt) · [Personvern](PERSONVERN.txt) · [Font licence](FONT-LICENSE.txt) (the logo is based on Lora)
+[Changelog](CHANGELOG.md) · [Privacy](PRIVACY.txt) · [Personvern](PERSONVERN.txt) · [Font licence](FONT-LICENSE.txt) · [ZXing](ZXING-LICENSE.txt) (the logo is based on Lora)
 
 © 2026 Kent Nygjerdet
 

@@ -2,7 +2,7 @@ uSend envía archivos entre el móvil y el PC por tu propia red local, cifrados.
 
 El PC guarda: los archivos que recibes, la carpeta y el idioma elegidos, el código del enlace, el certificado y la clave privada. La instalación crea accesos directos y, en Windows, una entrada en Aplicaciones instaladas. Hay un archivo temporal mientras dura una transferencia.
 
-El móvil guarda: la app de Android guarda el enlace a tu PC, los archivos que descargas (en Descargas) y datos normales de la vista web. Una copia temporal se borra tras el envío, pero puede quedar si la app se interrumpe. Un navegador puede guardar el enlace en el historial, la excepción del certificado, el ajuste de envío directo y los nombres de carpeta que hayas escrito.
+El móvil guarda: la app de Android guarda el enlace a tu PC, los archivos que descargas (en Descargas) y datos normales de la vista web. Una copia temporal se borra tras el envío, pero puede quedar si la app se interrumpe. Un navegador puede guardar el enlace en el historial, la excepción del certificado, el ajuste de envío directo y los nombres de carpeta que hayas escrito. La app de Android usa la cámara solo para leer el código QR; no se guardan ni se envían imágenes.
 
 Quién tiene acceso: cualquiera en la misma red con el código QR o el enlace puede enviar archivos al PC (a la carpeta de recepción, Imágenes o Vídeos), ver los nombres de las subcarpetas de la carpeta de recepción y ver, descargar o quitar los archivos que hayas arrastrado. No compartas el código.
 

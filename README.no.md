@@ -31,12 +31,12 @@ Nettleseren varsler om sertifikatet første gang. Det er din egen PC sitt.
 - **Windows 10/11:** kjør `uSend-Setup.exe`. Den er ikke signert, så Windows kan advare.
 - **Linux x86_64** (glibc 2.39+): pakk ut, og kjør `sh uSend/install.sh`.
 - **iPhone:** åpne siden i Safari, *Del → Legg til på Hjem-skjerm*. Ikke testet ennå.
-- **Android:** last ned `uSend.apk` på mobilen og tillat installasjonen. Ikke på Google Play ennå.
+- **Android:** last ned `uSend.apk` på mobilen og tillat installasjonen. Ikke på Google Play ennå. Åpne den og trykk *Skann QR-kode*.
 
 ## Trygt
 
 Kryptert på ditt eget nett. Ingen konto, sky, reklame eller sporing. Alle med QR-koden kan sende filer til PC-en din, så ikke del den.
 
-[Endringslogg](CHANGELOG.md) · [Privacy](PRIVACY.txt) · [Personvern](PERSONVERN.txt) · [Fontlisens](FONT-LICENSE.txt) (logoen bygger på Lora)
+[Endringslogg](CHANGELOG.md) · [Privacy](PRIVACY.txt) · [Personvern](PERSONVERN.txt) · [Fontlisens](FONT-LICENSE.txt) · [ZXing](ZXING-LICENSE.txt) (logoen bygger på Lora)
 
 © 2026 Kent Nygjerdet

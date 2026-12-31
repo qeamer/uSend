@@ -1,5 +1,9 @@
 # Changelog
 
+## Android app – 2026-12-31
+- Scan the QR code inside the app
+- Available as a download (uSend.apk)
+
 ## 1.1.0 – 2026-12-29
 - Windows and Linux update themselves at startup, shown by a red line
 - Five languages: English, Norwegian, German, Spanish and French.
