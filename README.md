@@ -8,6 +8,8 @@
 
 <p align="center"><img src="bilder/guide-en.webp" width="820" alt="uSend – simple filesharing from phone to PC"></p>
 
+<p align="center"><img src="bilder/guide-phones-en.webp" width="820" alt="uSend – phone to phone, no PC"></p>
+
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend.apk"><img src="bilder/last-android.svg" width="170" alt="Android: uSend.apk"></a>
@@ -31,7 +33,7 @@ The browser warns about the certificate the first time. It is your own PC's.
 - **Windows 10/11:** run `uSend-Setup.exe`. It is not signed, so Windows may warn.
 - **Linux x86_64** (glibc 2.39+): unpack, then `sh uSend/install.sh`.
 - **iPhone:** open the page in Safari, *Share → Add to Home Screen*. Not tested yet.
-- **Android:** download `uSend.apk` on the phone and allow the install. Not on Google Play yet. Open it and tap *Scan QR code*.
+- **Android:** download `uSend.apk` on the phone and allow the install. Not on Google Play yet. Open it and tap *Scan QR code*. Phone to phone: tap *My QR code* on one and scan it with the other.
 
 ## Safe
 

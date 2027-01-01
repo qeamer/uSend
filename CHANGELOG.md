@@ -1,6 +1,7 @@
 # Changelog
 
 ## Android app – 2026-12-31
+- Phone to phone: show your own QR code, and send files both ways
 - Scan the QR code inside the app
 - Available as a download (uSend.apk)
 

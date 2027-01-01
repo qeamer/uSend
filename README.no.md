@@ -8,6 +8,8 @@
 
 <p align="center"><img src="bilder/guide-no.webp" width="820" alt="uSend – enkel fildeling fra mobil til PC"></p>
 
+<p align="center"><img src="bilder/guide-phones-no.webp" width="820" alt="uSend – mobil til mobil, uten PC"></p>
+
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend.apk"><img src="bilder/last-android-no.svg" width="170" alt="Android: uSend.apk"></a>
@@ -31,7 +33,7 @@ Nettleseren varsler om sertifikatet første gang. Det er din egen PC sitt.
 - **Windows 10/11:** kjør `uSend-Setup.exe`. Den er ikke signert, så Windows kan advare.
 - **Linux x86_64** (glibc 2.39+): pakk ut, og kjør `sh uSend/install.sh`.
 - **iPhone:** åpne siden i Safari, *Del → Legg til på Hjem-skjerm*. Ikke testet ennå.
-- **Android:** last ned `uSend.apk` på mobilen og tillat installasjonen. Ikke på Google Play ennå. Åpne den og trykk *Skann QR-kode*.
+- **Android:** last ned `uSend.apk` på mobilen og tillat installasjonen. Ikke på Google Play ennå. Åpne den og trykk *Skann QR-kode*. Mobil til mobil: trykk *Min QR-kode* på den ene og skann med den andre.
 
 ## Trygt
 
