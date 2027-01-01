@@ -6,9 +6,7 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/guide-es.webp" width="820" alt="uSend – archivos del móvil al PC"></p>
-
-<p align="center"><img src="bilder/guide-phones-es.webp" width="820" alt="uSend – móvil a móvil, sin PC"></p>
+<p align="center"><img src="bilder/oversikt-es.webp" width="820" alt="uSend – archivos del móvil al PC"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
@@ -18,7 +16,7 @@
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
-<p align="center"><sub>≈ 0,1 s · 1,5 MB · 33 kB · TLS</sub></p>
+<p align="center"><sub>≈ 0,1 s · 1,5 MB · 120 kB · TLS</sub></p>
 
 ## Cómo funciona
 
@@ -33,7 +31,7 @@ El navegador avisa del certificado la primera vez. Es el de tu propio PC.
 - **Windows 10/11:** ejecuta `uSend-Setup.exe`. No está firmado, así que Windows puede avisar.
 - **Linux x86_64** (glibc 2.39+): descomprime y ejecuta `sh uSend/install.sh`.
 - **iPhone:** abre la página en Safari, *Compartir → Añadir a pantalla de inicio*. Aún sin probar.
-- **Android:** descarga `uSend.apk` en el móvil y permite la instalación. Aún no está en Google Play. Ábrela y toca *Escanear código QR*. Móvil a móvil: toca *Mi código QR* en uno y escanéalo con el otro.
+- **Android:** descarga `uSend.apk` en el móvil y permite la instalación. Aún no está en Google Play. Ábrela y toca *Escanear código QR*. Móvil a móvil: toca *Móvil a móvil* (o *Mi código QR*) en uno y escanéalo con el otro.
 
 ## Seguro
 

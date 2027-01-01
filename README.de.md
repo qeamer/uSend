@@ -6,9 +6,7 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/guide-de.webp" width="820" alt="uSend – einfach Dateien vom Handy zum PC"></p>
-
-<p align="center"><img src="bilder/guide-phones-de.webp" width="820" alt="uSend – Handy zu Handy, ohne PC"></p>
+<p align="center"><img src="bilder/oversikt-de.webp" width="820" alt="uSend – einfach Dateien vom Handy zum PC"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
@@ -18,7 +16,7 @@
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
-<p align="center"><sub>≈ 0,1 s · 1,5 MB · 33 kB · TLS</sub></p>
+<p align="center"><sub>≈ 0,1 s · 1,5 MB · 120 kB · TLS</sub></p>
 
 ## So funktioniert es
 
@@ -33,7 +31,7 @@ Der Browser warnt beim ersten Mal vor dem Zertifikat. Es ist das deines eigenen 
 - **Windows 10/11:** starte `uSend-Setup.exe`. Sie ist nicht signiert, daher kann Windows warnen.
 - **Linux x86_64** (glibc 2.39+): entpacken, dann `sh uSend/install.sh`.
 - **iPhone:** Seite in Safari öffnen, *Teilen → Zum Home-Bildschirm*. Noch nicht getestet.
-- **Android:** lade `uSend.apk` aufs Handy und erlaube die Installation. Noch nicht bei Google Play. Öffne sie und tippe auf *QR-Code scannen*. Handy zu Handy: auf dem einen *Mein QR-Code* antippen und mit dem anderen scannen.
+- **Android:** lade `uSend.apk` aufs Handy und erlaube die Installation. Noch nicht bei Google Play. Öffne sie und tippe auf *QR-Code scannen*. Handy zu Handy: auf dem einen *Handy zu Handy* (oder *Mein QR-Code*) antippen und mit dem anderen scannen.
 
 ## Sicher
 

@@ -1,7 +1,8 @@
 # Changelog
 
 ## Android app – 2026-12-31
-- Phone to phone: show your own QR code, and send files both ways
+- Phone to phone: show your own QR code, and send files both ways. The code is new every time and closes after 15 minutes without transfers
+- Sharing asks where to send when another phone is connected; tighter limits in the app's server
 - Scan the QR code inside the app
 - Available as a download (uSend.apk)
 

@@ -6,9 +6,7 @@
   <a href="README.fr.md"><img src="bilder/fr.svg" width="56" alt="Français"></a>
 </p>
 
-<p align="center"><img src="bilder/guide-en.webp" width="820" alt="uSend – simple filesharing from phone to PC"></p>
-
-<p align="center"><img src="bilder/guide-phones-en.webp" width="820" alt="uSend – phone to phone, no PC"></p>
+<p align="center"><img src="bilder/oversikt-en.webp" width="820" alt="uSend – simple filesharing from phone to PC"></p>
 
 <p align="center">
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-Setup.exe"><img src="bilder/last-windows.svg" width="170" alt="Windows: uSend-Setup.exe"></a>
@@ -18,7 +16,7 @@
   <a href="https://github.com/qeamer/uSend/releases/latest/download/uSend-linux-x86_64.tar.gz"><img src="bilder/last-linux.svg" width="170" alt="Linux: Ubuntu and Arch"></a>
 </p>
 
-<p align="center"><sub>Starts in about 0.1 s · PC program 1.5 MB · Android app 33 kB · Encrypted with TLS</sub></p>
+<p align="center"><sub>Starts in about 0.1 s · PC program 1.5 MB · Android app 120 kB · Encrypted with TLS</sub></p>
 
 ## How it works
 
@@ -33,7 +31,7 @@ The browser warns about the certificate the first time. It is your own PC's.
 - **Windows 10/11:** run `uSend-Setup.exe`. It is not signed, so Windows may warn.
 - **Linux x86_64** (glibc 2.39+): unpack, then `sh uSend/install.sh`.
 - **iPhone:** open the page in Safari, *Share → Add to Home Screen*. Not tested yet.
-- **Android:** download `uSend.apk` on the phone and allow the install. Not on Google Play yet. Open it and tap *Scan QR code*. Phone to phone: tap *My QR code* on one and scan it with the other.
+- **Android:** download `uSend.apk` on the phone and allow the install. Not on Google Play yet. Open it and tap *Scan QR code*. Phone to phone: tap *Phone to phone* (or *My QR code*) on one and scan it with the other.
 
 ## Safe
 
