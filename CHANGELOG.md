@@ -1,10 +1,12 @@
 # Changelog
 
-## Android app – 2026-12-31
+## 1.2.0 – 2027-01-02
+- PC: clearer window, with "To PC" above the code and "To phone" on the drop button. The address line is gone
+- PC: smoother text on Windows 11
 - Phone to phone: show your own QR code, and send files both ways. The code is new every time and closes after 15 minutes without transfers
 - Sharing asks where to send when another phone is connected; tighter limits in the app's server
 - Scan the QR code inside the app
-- Available as a download (uSend.apk)
+- Android app available as a download (uSend.apk)
 
 ## 1.1.0 – 2026-12-29
 - Windows and Linux update themselves at startup, shown by a red line
